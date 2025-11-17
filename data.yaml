@@ -1,0 +1,14 @@
+path: data
+train: train/images
+val: validation/images
+nc: 9
+names:
+- kertas-cup
+- kertas-sampah
+- kestas-cup
+- metal-botol
+- organik-sampah
+- plastik-botol
+- plastik-box
+- plastik-cup
+- plastik-sampah

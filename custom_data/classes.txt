@@ -1,0 +1,9 @@
+kertas-cup
+kertas-sampah
+kestas-cup
+metal-botol
+organik-sampah
+plastik-botol
+plastik-box
+plastik-cup
+plastik-sampah

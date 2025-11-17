@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "kertas-cup"
+    },
+    {
+      "id": 1,
+      "name": "kertas-sampah"
+    },
+    {
+      "id": 2,
+      "name": "kestas-cup"
+    },
+    {
+      "id": 3,
+      "name": "metal-botol"
+    },
+    {
+      "id": 4,
+      "name": "organik-sampah"
+    },
+    {
+      "id": 5,
+      "name": "plastik-botol"
+    },
+    {
+      "id": 6,
+      "name": "plastik-box"
+    },
+    {
+      "id": 7,
+      "name": "plastik-cup"
+    },
+    {
+      "id": 8,
+      "name": "plastik-sampah"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
